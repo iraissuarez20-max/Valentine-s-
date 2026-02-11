@@ -1,0 +1,63 @@
+@font-face {
+    font-family: 'SalonDuChocolat';
+    src: url('fonts/Salon du Chocolat.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #ffe5e5;
+}
+h1 {
+    font-family: 'SalonDuChocolat', cursive;
+    font-size: 2.5rem;
+    color: #090708;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    gap: 25px;
+    max-width: 600px;
+    margin: 25px;
+}
+
+.container .gif {
+    display: flex;
+    max-width: 300px;
+}
+
+.container .btn {
+    display: flex;
+    gap: 20px;
+}
+
+.gif {
+    width: 280px;       /* Ajusta el tamaño aquí */
+    max-width: 100%;    /* Se adapta a cualquier pantalla */
+    display: block;
+    margin: 0 auto 20px auto;
+}
+
+.btn a {
+    text-decoration: none;
+    color: #565656;
+    background: #ff96c5;
+    padding: 10px 25px;
+    border-radius: 10px;
+    box-shadow: 0.5rem 1rem 3rem hsl(0, 0, 0,0.3);
+
+}
